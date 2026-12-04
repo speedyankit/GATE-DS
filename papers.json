@@ -1,0 +1,326 @@
+[
+  {
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/AE_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/AG_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/AR_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/BM_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "BT",
+    "name": "Biotechnology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/BT_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "CE",
+    "name": "Civil Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CE_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CH_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "CS",
+    "name": "Computer Science & Information Technology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "CY",
+    "name": "Chemistry",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CY_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "DA",
+    "name": "Data Science & Artificial Intelligence",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "EC",
+    "name": "Electronics & Communication Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/EC_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/EE_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/ES_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/EY_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "GE",
+    "name": "Geomatics Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GE_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "GG",
+    "name": "Geology & Geophysics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GG_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/IN_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "MA",
+    "name": "Mathematics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/MA_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/ME_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "MN",
+    "name": "Mining Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/MN_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/MT_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "NM",
+    "name": "Naval Architecture & Marine Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/NM_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/PE_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "PH",
+    "name": "Physics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/PH_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "PI",
+    "name": "Production & Industrial Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/PI_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "RA",
+    "name": "Robotics & Automation",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/RA_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "ST",
+    "name": "Statistics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/ST_GATE2027_Syllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE_GATE2027_CombinedSyllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "XH",
+    "name": "Humanities & Social Sciences",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH_GATE2027_CombinedSyllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "XL",
+    "name": "Life Sciences",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL_GATE2027_CombinedSyllabus.pdf",
+    "kind": "paper"
+  },
+  {
+    "code": "GA",
+    "name": "General Aptitude (GA)",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GA_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE0",
+    "name": "Engineering Mathematics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE0_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE1",
+    "name": "Fluid Mechanics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE1_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE2",
+    "name": "Materials Science",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE2_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE3",
+    "name": "Solid Mechanics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE3_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE4",
+    "name": "Thermodynamics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE4_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE5",
+    "name": "Polymer Science and Engineering",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE5_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE6",
+    "name": "Food Technology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE6_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE7",
+    "name": "Atmospheric and Oceanic Sciences",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE7_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE8",
+    "name": "Energy Science",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE8_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XE9",
+    "name": "Textile Engineering & Fibre Science",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XE9_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH0",
+    "name": "Reasoning and Comprehension",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH0_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH1",
+    "name": "Economics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH1_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH2",
+    "name": "English",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH2_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH3",
+    "name": "Linguistics",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH3_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH4",
+    "name": "Philosophy",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH4_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH5",
+    "name": "Psychology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH5_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XH6",
+    "name": "Sociology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XH6_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XL0",
+    "name": "Chemistry",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL0_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XL1",
+    "name": "Biochemistry",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL1_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XL2",
+    "name": "Botany",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL2_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XL3",
+    "name": "Microbiology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL3_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XL4",
+    "name": "Zoology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL4_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  },
+  {
+    "code": "XL5",
+    "name": "Food Technology",
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/XL5_GATE2027_Syllabus.pdf",
+    "kind": "section"
+  }
+]
